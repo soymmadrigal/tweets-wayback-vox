@@ -41,31 +41,6 @@ streamlit run app.py
 
 Se abre en http://localhost:8501.
 
-## Publicar en GitHub
-
-Desde esta carpeta:
-
-```bash
-git init
-git add .
-git commit -m "Tweets recuperados en WayBack Machine"
-git branch -M main
-git remote add origin https://github.com/<usuario>/<repositorio>.git
-git push -u origin main
-```
-
-Comprueba que se sube la carpeta oculta `.streamlit/`.
-
-## Desplegar en Streamlit Community Cloud
-
-1. Entra en https://share.streamlit.io con tu cuenta de GitHub.
-2. *Create app* → *Deploy a public app from GitHub*.
-3. Elige el repositorio, la rama `main` y `app.py` como *Main file path*.
-4. En *Advanced settings*, selecciona Python 3.12.
-5. *Deploy*. La primera vez tarda un par de minutos en instalar las dependencias.
-
-Cada `git push` a `main` actualiza la aplicación automáticamente.
-
 ## Actualizar los datos
 
 Sustituye `data/tuits.parquet` por uno nuevo con las mismas columnas y haz `git push`:
@@ -86,6 +61,6 @@ Sustituye `data/tuits.parquet` por uno nuevo con las mismas columnas y haz `git 
 
 ## Aviso legal
 
-Proyecto periodístico independiente, sin afiliación con X Corp., Twitter ni Internet Archive.
+Ejercicio independiente, sin afiliación con X Corp., Twitter ni Internet Archive.
 Publicar un mensaje no implica imputar delito alguno a su autor. El texto completo del aviso está
 en la pestaña «Aviso legal» de la aplicación.

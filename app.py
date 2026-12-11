@@ -67,7 +67,7 @@ st.markdown(
 AVISO_LEGAL = """
 **Finalidad.** Este sitio sirve para **consultar tweets que fueron archivados por la
 [Wayback Machine](https://web.archive.org/) y que ya no están disponibles en Twitter** (hoy X).
-Tiene una finalidad exclusivamente informativa, periodística y de investigación, al amparo del
+Es un ejercicio independiente con finalidad exclusivamente informativa y de investigación, al amparo del
 derecho a comunicar y recibir información veraz (art. 20.1.d de la Constitución Española). Reúne
 mensajes que cargos públicos difundieron públicamente en su cuenta y que después dejaron de estar
 disponibles.
@@ -400,7 +400,7 @@ with tab_legal:
     st.markdown(AVISO_LEGAL)
 
 st.markdown(
-    '<div class="tf-footer">Proyecto periodístico independiente para consultar tweets archivados por la '
+    '<div class="tf-footer">Ejercicio independiente para consultar tweets archivados por la '
     f'<a href="{WAYBACK}" target="_blank" rel="noopener noreferrer">Wayback Machine</a> de Internet Archive '
     "que ya no están disponibles en Twitter. "
     "X y Twitter son marcas de X Corp.; este sitio no está afiliado a X Corp. ni a Internet Archive. "
